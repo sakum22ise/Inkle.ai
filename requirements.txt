@@ -1,0 +1,5 @@
+google-genai>=1.48.0
+requests>=2.32.5
+python-dotenv>=1.2.1
+streamlit>=1.51.0
+
